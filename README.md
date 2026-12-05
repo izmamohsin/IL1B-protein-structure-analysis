@@ -25,7 +25,7 @@ IL-1β is made as a 269-residue precursor, and only residues 117–269 (153 aa, 
 
 |AlphaFold overlaid on experimental 1I1B|Conservation mapped on the structure|
 |-|-|
-|![Fig 5. Predicted vs experimental](Figures/pairwise_alignment_AlphaFold_over_experimental.png)|![Fig 6. Conservation](Figures/IL1B_conservation_ChimeraX.png)|
+|![Fig 5. Predicted vs experimental](Figures/pairwise_alignment_AlphaFold_over_experimental.png)|![Fig 6. Conservation](Figures/conserved_regions-clustal_omega_ChimeraX.png)|
 
 Every other output image (cartoon, charge surface, receptor-bound 1ITB, alignment, tree, tool screenshots) is saved in the [Figures](Figures) folder and linked, tool by tool, in [methods.md](methods.md).
 
