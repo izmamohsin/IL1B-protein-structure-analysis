@@ -14,17 +14,18 @@ IL-1β is made as a 269-residue precursor, and only residues 117–269 (153 aa, 
 
 #### Key figures
 
+
 |Secondary structure by tool|AlphaFold confidence (pLDDT)|
 |-|-|
-|!\[Fig 1. Secondary structure comparison](Figures/Secondary\_structures\_comparison\_chart.png)|!\[Fig 2. AlphaFold confidence](Figures/AlphaFold\_confidence\_chart.png)|
+|![Fig 1. Secondary structure comparison](Figures/Secondary_structures_comparison_chart.png)|![Fig 2. AlphaFold confidence](Figures/AlphaFold_confidence_chart.png)|
 
 |Ramachandran plot: AlphaFold (117–269)|Ramachandran plot: SWISS-MODEL|
 |-|-|
-|!\[Fig 3. AlphaFold Ramachandran](Figures/AF-P01584-F1-model\_v6\_ramachandran.png)|!\[Fig 4. SWISS-MODEL Ramachandran](Figures/P01584\_swiss\_model\_ramachandran.png)|
+|![Fig 3. AlphaFold Ramachandran](Figures/AF-P01584-F1-model_v6_ramachandran.png)|![Fig 4. SWISS-MODEL Ramachandran](Figures/P01584_swiss_model_ramachandran.png)|
 
 |AlphaFold overlaid on experimental 1I1B|Conservation mapped on the structure|
 |-|-|
-|!\[Fig 5. Predicted vs experimental](Figures/pairwise\_alignment\_AlphaFold\_over\_experimental.png)|!\[Fig 6. Conservation](Figures/IL1B\_conservation\_ChimeraX.png)|
+|![Fig 5. Predicted vs experimental](Figures/pairwise_alignment_AlphaFold_over_experimental.png)|![Fig 6. Conservation](Figures/IL1B_conservation_ChimeraX.png)|
 
 Every other output image (cartoon, charge surface, receptor-bound 1ITB, alignment, tree, tool screenshots) is saved in the [Figures](Figures) folder and linked, tool by tool, in [methods.md](methods.md).
 
